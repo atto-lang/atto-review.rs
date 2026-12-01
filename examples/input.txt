@@ -1,0 +1,3 @@
+warning src/main.atto 7 effect Calls I/O
+error src/main.atto 7 effect Blocking I/O
+note src/main.atto 2 naming Rename helper
