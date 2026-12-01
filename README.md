@@ -24,3 +24,7 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 This tool consolidates provided diagnostics. Review automation, semantic diffs and GitHub publication are future work.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
