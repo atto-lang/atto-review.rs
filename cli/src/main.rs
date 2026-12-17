@@ -91,7 +91,7 @@ mod tests {
     use super::*;
     #[test]
     fn example() {
-        assert_eq!(run(include_str!("../examples/input.txt"), &[]).unwrap(), "note src/main.atto:2 naming Rename helper\nerror src/main.atto:7 effect Blocking I/O\n");
+        assert_eq!(run(include_str!("../../examples/input.txt"), &[]).unwrap(), "note src/main.atto:2 naming Rename helper\nerror src/main.atto:7 effect Blocking I/O\n");
     }
     #[test]
     fn rejects_bad_input() {
